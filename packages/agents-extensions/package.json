@@ -45,7 +45,7 @@
     "@ai-sdk/provider": "^2.0.0 || ^3.0.0",
     "@openai/agents": "workspace:>=0.0.0",
     "@openai/codex-sdk": ">=0.86.0",
-    "ws": "^8.18.1",
+    "ws": "^8.21.0",
     "zod": "^4.0.0"
   },
   "peerDependenciesMeta": {
@@ -72,7 +72,7 @@
     "@openai/agents": "workspace:>=0.0.0",
     "@openai/codex-sdk": "^0.86.0",
     "@types/debug": "^4.1.12",
-    "ws": "^8.18.1",
+    "ws": "^8.21.0",
     "zod": "^4.0.0"
   },
   "files": [
